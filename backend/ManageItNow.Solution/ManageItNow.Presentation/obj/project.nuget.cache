@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "LLYcSYO6lfY=",
+  "success": true,
+  "projectFilePath": "D:\\crm-platform\\backend\\ManageItNow.Solution\\ManageItNow.Presentation\\ManageItNow.Presentation.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\TSHIAMO\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.8\\microsoft.aspnetcore.openapi.10.0.8.nupkg.sha512",
+    "C:\\Users\\TSHIAMO\\.nuget\\packages\\microsoft.openapi\\3.7.0\\microsoft.openapi.3.7.0.nupkg.sha512"
+  ],
+  "logs": []
+}
